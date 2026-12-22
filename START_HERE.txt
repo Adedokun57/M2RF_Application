@@ -1,0 +1,34 @@
+M2RF RESEARCH APPLICATION — VERSION 0.8.2
+INSTITUTIONAL INTERFACE REDESIGN
+
+Appearance: use the Light/Dark selector in the left sidebar under Display Preferences. Inter is used when the font service is reachable; system sans-serif fonts are used as fallback.
+
+MULTIMODAL STATEMENT RESEARCH APPLICATION — VERSION 0.8.1
+M2RF primary purpose: THREE CLASSES ONLY — TRUTH, LIE / FALSEHOOD, UNCERTAIN
+
+1. Extract the ZIP package to a local folder.
+2. Run INSTALL_WINDOWS.bat for the core application.
+3. Run INSTALL_VIDEO_CPU.bat for Py-Feat facial AU processing.
+4. Run INSTALL_EFFICIENTNET_CPU.bat only for the optional visual-embedding experiment.
+5. Run INSTALL_BENCHMARK_MODELS_CPU.bat to install XGBoost, CatBoost and LightGBM.
+6. Install FFmpeg and run INSTALL_AUDIO_CPU.bat if transcription and diarisation are required.
+7. Start the dashboard with START_APPLICATION.bat.
+
+PRIMARY M2RF MODEL OUTPUTS
+- Truth -> Predicted Truth.
+- Intentional Lie / deliberate falsehood -> Predicted Lie.
+- Uncertain / supported non-deliberate falsehood -> Predicted Uncertain.
+
+Motive unresolved is an internal review status, not a fourth prediction class. It remains in the audit dataset and is excluded from M2RF training. A false statement alone does not prove intentional deception. An Uncertain label requires positive evidence supporting a non-deliberate error; lack of evidence of intent alone is not enough.
+
+RESEARCH SETUP
+- Fill in the 89-participant register using actual pseudonymous participant records.
+- Import the actual 3,720 frame observations; the blank template is not research data.
+- Link each frame to its participant, speaker, interview, video and statement. Frame observations are aggregated to statement level before primary modelling.
+- Use the 17 configured FACS AUs and verify the five provisional LIWC fields against the original LIWC export/codebook.
+- Obtain independent factual and motive assessments, adjudicate disagreements and retain the audit history.
+- Train the primary M2RF from the Model training & evaluation tab. The prediction tab defaults to M2RF; binary and evidence-status models are optional supporting experiments.
+
+See docs/PRIMARY_M2RF_WORKFLOW_v0.8.1.md, docs/COMPLETE_APPLICATION_MANUAL.md, docs/RESEARCH_PROTOCOL.md and docs/M2RF_IMPLEMENTATION_ALIGNMENT_v0.8.0.md.
+
+Scientific boundary: M2RF is an exploratory research classifier, not a lie detector, forensic decision tool or proof of intention. No accuracy results are preloaded or claimed.

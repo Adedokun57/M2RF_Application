@@ -1,0 +1,9 @@
+[project]
+name = "evidence-labelled-multimodal-statement-research"
+version = "0.8.2"
+description = "Motive-aware multimodal statement research and M2RF benchmark application"
+requires-python = ">=3.11,<3.14"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

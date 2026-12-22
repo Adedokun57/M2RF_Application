@@ -1,0 +1,13 @@
+{
+  "study_name": "Motive-Driven Multiclass Random Forest (M2RF)",
+  "participant_target": 89,
+  "frame_observation_target": 3720,
+  "legacy_reported_class_distribution": {
+    "truth": 1500,
+    "lie": 1440,
+    "uncertain": 780
+  },
+  "frame_observation_unit": "sampled video-frame observation",
+  "primary_modelling_unit": "timestamped factual statement aggregated from linked frame observations",
+  "warning": "The target counts are taken from the supplied thesis description. Empty template rows are placeholders, not actual participants, observations, labels or feature values. The historic Truth/Lie/Uncertain counts are source-reported legacy labels and must be re-adjudicated under the motive-aware definitions; confirm the original LIWC codebook/export before reporting feature reproduction."
+}
